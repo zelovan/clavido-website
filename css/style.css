@@ -334,3 +334,72 @@ a:focus-visible,
 .site-footer p {
     margin: 0;
 }
+
+.event-meta {
+    font-size: 17px;
+    color: var(--slate);
+}
+
+.event .price {
+    margin-top: auto;}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 560px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form label {
+    font-weight: 600;
+    color: var(--wine);
+}
+
+.form input,
+.form select,
+.form textarea {
+    padding: 10px 12px;
+    border: 2px solid var(--gold);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ink);
+    font: inherit;
+}
+
+.form input:focus-visible,
+.form select:focus-visible,
+.form textarea:focus-visible {
+    outline: 3px solid var(--amber);
+    outline-offset: 1px;
+}
+
+.form .btn {
+    align-self: flex-start;
+}
+
+.form-message {
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.form-message[hidden] {
+    display: none;
+}
+
+.form-message.success {
+    background: var(--green);
+    color: var(--cream);
+}
+
+.form-message.error {
+    background: var(--wine);
+    color: var(--cream);
+}

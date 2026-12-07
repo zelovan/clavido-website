@@ -23,3 +23,98 @@
                 <a href="contact.html">Contact &amp; Owl-post</a>
             </nav>
         </header>
+
+        <main>
+            <h1>Workshop &amp; Events</h1>
+            <p class="lead">Learn the craft with your own hands. Every session starts from zero, and every question is welcome.</p>
+
+            <section class="section" style="margin-top:0">
+                <h2>December sessions</h2>
+                <p class="sub">Small groups of ten or fewer, with all materials provided.</p>
+                <div class="grid">
+                <article class="card event">
+                    <span class="tag">Brewing</span>
+                    <h3>Potion Brewing Basics</h3>
+                    <p class="event-meta"><strong>Sat 12 Dec 2026</strong> &middot; 2:00 PM – 5:00 PM</p>
+                    <p>Brew your first batch of Moonwater Tonic from start to finish. You will learn to measure, steep and bottle, and you take your potion home with its own label.</p>
+                    <p class="event-meta">6 seats left</p>
+                    <span class="price">₱650</span>
+                    <a class="btn alt" href="#reserve" data-pick="brewing">Reserve a seat</a>
+                </article>
+                <article class="card event">
+                    <span class="tag">Binding</span>
+                    <h3>Sewn Spine Bookbinding</h3>
+                    <p class="event-meta"><strong>Sat 19 Dec 2026</strong> &middot; 1:00 PM – 5:00 PM</p>
+                    <p>Fold, stitch and cover a small notebook using the same sewn binding we use for our tomes. Your book opens flat and lasts for years.</p>
+                    <p class="event-meta">4 seats left</p>
+                    <span class="price">₱850</span>
+                    <a class="btn alt" href="#reserve" data-pick="binding">Reserve a seat</a>
+                </article>
+                <article class="card event">
+                    <span class="tag">Combined</span>
+                    <h3>Brew &amp; Bind Night</h3>
+                    <p class="event-meta"><strong>Sat 26 Dec 2026</strong> &middot; 6:00 PM – 9:00 PM</p>
+                    <p>A relaxed evening that pairs both crafts. Brew a small calming potion, then bind a pocket-sized journal to keep your recipes in.</p>
+                    <p class="event-meta">8 seats left</p>
+                    <span class="price">₱1,100</span>
+                    <a class="btn alt" href="#reserve" data-pick="combined">Reserve a seat</a>
+                </article>
+                </div>
+            </section>
+
+            <section class="section two-col">
+                <div class="panel">
+                    <h2>What to bring</h2>
+                    <p>Just yourself. We provide the herbs, bottles, thread, paper and aprons.</p>
+                    <p>Wear sleeves you do not mind rolling up, and bring a bag for your finished work.</p>
+                </div>
+                <div class="panel">
+                    <h2>Good to know</h2>
+                    <p>Doors open fifteen minutes before each session starts.</p>
+                    <p>If you cannot make it, tell us at least two days ahead and we will move your seat to another date.</p>
+                </div>
+            </section>
+
+            <section class="section panel" id="reserve">
+                <h2>Reserve a seat</h2>
+                <p class="sub">Fill in the form and we will confirm by owl-post within two days.</p>
+                <form class="form" data-form="workshop" novalidate>
+                    <div class="form-row">
+                        <label for="w-name">Full name</label>
+                        <input type="text" id="w-name" name="name" required autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <label for="w-email">Email</label>
+                        <input type="email" id="w-email" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-row">
+                        <label for="w-session">Session</label>
+                        <select id="w-session" name="session" required>
+                            <option value="">Choose a session</option>
+                            <option value="brewing">Sat 12 Dec – Potion Brewing Basics (₱650)</option>
+                            <option value="binding">Sat 19 Dec – Sewn Spine Bookbinding (₱850)</option>
+                            <option value="combined">Sat 26 Dec – Brew &amp; Bind Night (₱1,100)</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="w-seats">Number of seats</label>
+                        <input type="number" id="w-seats" name="seats" min="1" max="4" value="1" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="w-notes">Anything we should know? (optional)</label>
+                        <textarea id="w-notes" name="notes" rows="3"></textarea>
+                    </div>
+                    <button class="btn" type="submit">Send reservation</button>
+                    <p class="form-message" role="status" hidden></p>
+                </form>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Brew &amp; Bindings. All rights reserved.<br>
+                Author: Paul Vincent C. Clavido
+            </p>
+        </footer>
+        <script src="js/main.js"></script>
+    </body>
+</html>
