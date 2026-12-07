@@ -23,3 +23,65 @@
                 <a href="contact.html" aria-current="page">Contact &amp; Owl-post</a>
             </nav>
         </header>
+
+        <main>
+            <h1>Contact &amp; Owl-post</h1>
+            <p class="lead">Questions about an order, a workshop or a rare edition? Send us an owl, or use the form below.</p>
+
+            <div class="two-col">
+                <section class="panel">
+                    <h2>Send a message</h2>
+                    <form class="form" data-form="contact" novalidate>
+                        <div class="form-row">
+                            <label for="c-name">Your name</label>
+                            <input type="text" id="c-name" name="name" required autocomplete="name">
+                        </div>
+                        <div class="form-row">
+                            <label for="c-email">Email</label>
+                            <input type="email" id="c-email" name="email" required autocomplete="email">
+                        </div>
+                        <div class="form-row">
+                            <label for="c-topic">Topic</label>
+                            <select id="c-topic" name="topic" required>
+                                <option value="">Choose a topic</option>
+                                <option>An order or delivery</option>
+                                <option>A workshop</option>
+                                <option>A rare edition</option>
+                                <option>Something else</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <label for="c-message">Message</label>
+                            <textarea id="c-message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button class="btn" type="submit">Send owl</button>
+                        <p class="form-message" role="status" hidden></p>
+                    </form>
+                </section>
+
+                <section class="panel">
+                    <h2>Visit the shop</h2>
+                    <p><strong>Address</strong><br>12 Lantern Lane, Old Town Market</p>
+                    <p><strong>Hours</strong><br>Tuesday to Saturday, 10:00 AM - 6:00 PM<br>Closed Sunday and Monday</p>
+                    <p><strong>Owl-post</strong><br>hello@brewandbindings.example</p>
+                </section>
+            </div>
+
+            <section class="section">
+                <h2>Owl-post delivery</h2>
+                <p class="sub">Every order travels by owl. Here is one on its way to your address.</p>
+                <figure class="tracker">
+                    <img src="images/Delivery_tracker.gif" alt="An orange owl flying along a dotted route across a town map, showing a delivery in progress" width="1152" height="648" loading="lazy">
+                    <figcaption>Most orders reach you within two to three days.</figcaption>
+                </figure>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 Brew &amp; Bindings. All rights reserved.<br>
+                Author: Paul Vincent C. Clavido
+            </p>
+        </footer>
+        <script src="js/main.js"></script>
+    </body>
+</html>
