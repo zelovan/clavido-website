@@ -1,6 +1,45 @@
 (function () {
     "use strict";
 
+    var KEY = "bb-cart-count";
+
+    function readCount() {
+        try { return parseInt(localStorage.getItem(KEY), 10) || 0; }
+        catch (e) { return 0; }
+    }
+    function saveCount(n) {
+        try { localStorage.setItem(KEY, String(n)); } catch (e) { }
+    }
+
+    function showCount(n) {
+        document.querySelectorAll(".cart-count, .cart-count-text").forEach(function (el) {
+            el.textContent = n;
+        });
+        document.querySelectorAll(".cart-count").forEach(function (el) {
+            el.classList.toggle("has-items", n > 0);
+        });
+    }
+
+    var count = readCount();
+    showCount(count);
+
+    document.querySelectorAll(".add-to-cart").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            count += 1;
+            saveCount(count);
+            showCount(count);
+        });
+    });
+
+    var clear = document.getElementById("cart-clear");
+    if (clear) {
+        clear.addEventListener("click", function () {
+            count = 0;
+            saveCount(0);
+            showCount(0);
+        });
+    }
+
     document.querySelectorAll("form[data-form]").forEach(function (form) {
         var msg = form.querySelector(".form-message");
 
