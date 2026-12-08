@@ -298,7 +298,7 @@ a:focus-visible,
     margin: 0 auto;
     max-width: 100%; /* Prevents overflow on small screens */
     height: auto;
-  }
+}
 
 .site-footer {
     padding: 28px 24px;
@@ -319,7 +319,8 @@ a:focus-visible,
 }
 
 .event .price {
-    margin-top: auto;}
+    margin-top: auto;
+}
 
 .form {
     display: flex;
@@ -454,4 +455,8 @@ a:focus-visible,
     height: 100%;
     object-fit: cover;
     z-index: -1;
+}
+
+.section.first {
+    margin-top: 0;
 }
