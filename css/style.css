@@ -30,17 +30,13 @@ body {
     flex-direction: column
 }
 
-
-
 a {
-    
     color: var(--wine);
 }
 
 a:hover {
     color: var(--ember);
 }
-
 
 main {
     max-width: 1100px;
@@ -107,12 +103,9 @@ h3 {
     transition: background .2s, color .2s;
 }
 
-
-
 .site-nav a:hover {
     color: var(--amber);
 }
-
 
 .site-nav a[aria-current="page"] {
     background: var(--wine);
@@ -120,14 +113,11 @@ h3 {
     border-bottom-color: var(--amber);
 }
 
-
 a:focus-visible,
 .btn:focus-visible {
     outline: 3px solid var(--amber);
     outline-offset: 2px;
 }
-
-
 
 .brand {
     display: flex;
@@ -155,18 +145,6 @@ a:focus-visible,
     display: flex;
     flex-wrap: wrap;
     gap: 4px;
-}
-
-.site-nav a{
-    padding: 10px 12px;
-    border-radius: 4px;
-    color: var(--cream);
-    text-decoration: none;
-    border-bottom: 2px solid transparent;
-}
-
-.site-nav a:hover {
-    color: var(--amber);
 }
 
 .btn {
@@ -452,4 +430,19 @@ a:focus-visible,
 .add-to-cart:disabled {
     cursor: default;
     background: var(--green);
+}
+
+@media (max-width: 800px) {
+    .two-col,
+    .values {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        font-size: 18px;
+    }
+
+    .site-header {
+        justify-content: center;
+    }
 }
