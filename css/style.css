@@ -446,6 +446,11 @@ a:focus-visible,
     .site-header {
         justify-content: center;
     }
+
+    .site-header {
+        position: static;
+        justify-content: center;
+    }
 }
 
 .story-bg {
